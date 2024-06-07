@@ -24,21 +24,9 @@ Bộ dữ liệu nghiên cứu được lấy từ khoa Y học hạt nhân-Bệ
 - Chụp động toàn thân: Kích thước ảnh 256 x 1024, 15 phút/mét. 512 x 1024, 7 phút/mét ANT(ảnh phía trước)+POST(ảnh phía sau) tuyến giáp. Kỹ thuật này chụp toàn thân nhằm đánh giá được sự di căn của mô giáp xâm lấn sang các mô tạng khác trong cơ thể.
 
 - Chụp tĩnh: Kích thước ảnh 256 x 256, 10 phút. ANT + POST. Kỹ thuật này bổ sung thêm khi có yêu cầu của bác sĩ đối với những ca chưa rõ ràng bắt xạ hay không ở tuyến giáp vùng cổ.
-
-<!-- <div style="display: flex; justify-content: space-around; text-align: center;">
-  <div style="display: inline-block; width: 45%;">
-    <p>a) Ảnh SPECT phía trước (ANT)</p>
-    <img src="./assets/media/image1.jpg" alt="Image 1" style="width: 200px;" >
-    
-  </div>
-  <div style="display: inline-block; width: 45%;">
-    <p>b) Ảnh SPECT mặt sau (POST)</p>
-    <img src="./assets/media/image2.jpg" alt="Image 2"; style="width: 200px;" >    
-  </div>
-</div> -->
 a) Ảnh SPECT phía trước (ANT)             |  b) Ảnh SPECT mặt sau (POST)
 :-------------------------:|:-------------------------:
-![](./assets/media/image1.jpg)  |  ![](./assets/media/image2.jpg)
+![](https://github.com/108dataset/thyroid_spect/blob/main/assets/media/image1.jpg)  |  ![](https://github.com/108dataset/thyroid_spect/blob/main/assets/media/image2.jpg)
 <p align="center">
 <i>Hình 1: Hình ảnh xạ hình SPECT từ bệnh nhân</i>
 </p>
